@@ -23,5 +23,17 @@ create table pets (
 	owner_id int
 );
 
-
 show tables;
+describe addresses;
+
+alter table addresses
+add primary key (id);
+
+alter table addresses
+modify id int null;
+
+describe people;
+describe pets;
+
+alter table pets
+add primary key (id);
